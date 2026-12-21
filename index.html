@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2eb">
+  <meta name="description" content="Explore Sawaftah Furniture & Interiors, a curated collection of interior furniture and hospitality design ideas.">
+  <title>Sawaftah Furniture & Interiors</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sawaftah home">
+      <img src="assets/mark.svg" width="43" height="43" alt="">
+      <span class="brand-copy"><strong>Sawaftah</strong><span data-i18n="brandSub">Furniture & Interiors</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#collection" data-i18n="navCollection">Collection</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button id="language" class="language" type="button" lang="ar">العربية</button>
+      <a class="header-order" href="https://wa.me/962775931952" target="_blank" rel="noopener" data-i18n="order">Enquire</a>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="line"></span><span data-i18n="heroEyebrow">Furniture & interior design</span></div>
+        <h1 data-i18n="heroTitle">Spaces with<br><em>character.</em></h1>
+        <p data-i18n="heroText">Explore a curated selection of furniture and interior ideas for homes, workplaces and hospitality spaces.</p>
+        <a class="primary" href="#collection"><span data-i18n="explore">Explore the collection</span><span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/interior-26.webp" alt="" fetchpriority="high">
+        <div class="hero-caption"><span data-i18n="featured">Featured interior</span><span>01 / 06</span></div>
+      </div>
+    </section>
+    <section id="collection" class="collection">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="line"></span><span data-i18n="curated">Curated selection</span></div><h2 data-i18n="collectionTitle">The collection</h2></div>
+        <p data-i18n="collectionText">Browse by space and find ideas for your next interior.</p>
+      </div>
+      <div id="filters" class="filters" aria-label="Filter collection"></div>
+      <div id="gallery" class="gallery"></div>
+    </section>
+    <section id="contact" class="contact">
+      <div>
+        <div class="eyebrow"><span class="line"></span><span data-i18n="contactEyebrow">Get in touch</span></div>
+        <h2 data-i18n="contactTitle">Have a space in mind?</h2>
+        <p data-i18n="contactText">Send us a reference image and your measurements to enquire about pricing and availability.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="primary" href="https://wa.me/962775931952" target="_blank" rel="noopener"><span data-i18n="whatsapp">WhatsApp enquiry</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="phone" dir="ltr" href="tel:+962775931952">+962 77 593 1952</a>
+      </div>
+    </section>
+  </main>
+  <footer><span>Sawaftah Furniture & Interiors</span><span data-i18n="footer">Furniture & interior collection</span></footer>
+  <dialog id="detail">
+    <button class="close" id="close" type="button" aria-label="Close">×</button>
+    <img id="detail-image" alt="">
+    <div class="detail-copy"><div class="eyebrow" id="detail-code"></div><h2 id="detail-title"></h2>
+      <a class="primary" id="detail-order" target="_blank" rel="noopener"><span data-i18n="askModel">Enquire about this design</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+</body>
+</html>
